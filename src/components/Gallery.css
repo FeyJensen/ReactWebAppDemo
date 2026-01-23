@@ -1,0 +1,15 @@
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 4rem;
+  padding: 4rem;
+  margin-top: 1rem;
+}
+
+.gallery-grid > a > div {
+  transition: transform 0.2s ease;
+}
+
+.gallery-grid > a > div:hover {
+  transform: scale(1.05);
+}
