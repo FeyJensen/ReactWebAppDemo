@@ -2,6 +2,9 @@
 
 A React single-page application demonstrating authentication, routing, and a photo gallery with search functionality.
 
+<img width="553" height="399" alt="Screenshot 2026-01-23 at 9 14 43 PM" src="https://github.com/user-attachments/assets/6906c6f9-2ff5-4734-9a31-ce171e735c9a" />
+<img width="1101" height="569" alt="Screenshot 2026-01-23 at 9 14 55 PM" src="https://github.com/user-attachments/assets/d7b53ca8-c325-40b7-9fe1-e34e8b12616a" />
+
 ## Features
 
 - **Phone Authentication** - Login page with phone number verification (+254712345678)
